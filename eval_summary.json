@@ -1,0 +1,135 @@
+{
+  "total_evaluated": 6,
+  "model": "llama-3.1-8b-instant",
+  "few_shot_k": 3,
+  "global": {
+    "zero_shot": {
+      "bleu": 0.0535,
+      "rouge_l": 0.2059,
+      "cosine_sim": 0.5136,
+      "keyword_score": 0.4071,
+      "combined": 0.331
+    },
+    "few_shot": {
+      "bleu": 0.2162,
+      "rouge_l": 0.4042,
+      "cosine_sim": 0.6367,
+      "keyword_score": 0.5964,
+      "combined": 0.4958
+    },
+    "improvement": {
+      "bleu": 0.1627,
+      "rouge_l": 0.1983,
+      "cosine_sim": 0.123,
+      "keyword_score": 0.1893,
+      "combined": 0.1648
+    },
+    "pct_improved": 66.7
+  },
+  "per_domain": {
+    "Cloud Infrastructure": {
+      "count": 3,
+      "zero_shot": {
+        "bleu": 0.0715,
+        "rouge_l": 0.2478,
+        "cosine_sim": 0.6354,
+        "keyword_score": 0.5476,
+        "combined": 0.417
+      },
+      "few_shot": {
+        "bleu": 0.1799,
+        "rouge_l": 0.2403,
+        "cosine_sim": 0.458,
+        "keyword_score": 0.4095,
+        "combined": 0.3412
+      }
+    },
+    "Operation Analysis": {
+      "count": 3,
+      "zero_shot": {
+        "bleu": 0.0354,
+        "rouge_l": 0.1641,
+        "cosine_sim": 0.3918,
+        "keyword_score": 0.2667,
+        "combined": 0.245
+      },
+      "few_shot": {
+        "bleu": 0.2525,
+        "rouge_l": 0.5682,
+        "cosine_sim": 0.8154,
+        "keyword_score": 0.7833,
+        "combined": 0.6504
+      }
+    }
+  },
+  "per_category": {
+    "table_lineage": {
+      "count": 1,
+      "zero_shot": {
+        "bleu": 0.0579,
+        "rouge_l": 0.1961,
+        "cosine_sim": 0.599,
+        "keyword_score": 0.2,
+        "combined": 0.3172
+      },
+      "few_shot": {
+        "bleu": 0.2109,
+        "rouge_l": 0.7198,
+        "cosine_sim": 0.7069,
+        "keyword_score": 0.6,
+        "combined": 0.615
+      }
+    },
+    "data_flow": {
+      "count": 1,
+      "zero_shot": {
+        "bleu": 0.0484,
+        "rouge_l": 0.2961,
+        "cosine_sim": 0.5765,
+        "keyword_score": 0.6,
+        "combined": 0.4179
+      },
+      "few_shot": {
+        "bleu": 0.2464,
+        "rouge_l": 0.5034,
+        "cosine_sim": 0.8472,
+        "keyword_score": 1.0,
+        "combined": 0.6845
+      }
+    },
+    "quality": {
+      "count": 1,
+      "zero_shot": {
+        "bleu": 0.0,
+        "rouge_l": 0.0,
+        "cosine_sim": 0.0,
+        "keyword_score": 0.0,
+        "combined": 0.0
+      },
+      "few_shot": {
+        "bleu": 0.3003,
+        "rouge_l": 0.4813,
+        "cosine_sim": 0.892,
+        "keyword_score": 0.75,
+        "combined": 0.6516
+      }
+    },
+    "structure": {
+      "count": 3,
+      "zero_shot": {
+        "bleu": 0.0715,
+        "rouge_l": 0.2478,
+        "cosine_sim": 0.6354,
+        "keyword_score": 0.5476,
+        "combined": 0.417
+      },
+      "few_shot": {
+        "bleu": 0.1799,
+        "rouge_l": 0.2403,
+        "cosine_sim": 0.458,
+        "keyword_score": 0.4095,
+        "combined": 0.3412
+      }
+    }
+  }
+}
