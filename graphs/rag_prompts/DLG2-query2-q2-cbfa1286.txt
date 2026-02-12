@@ -1,0 +1,82 @@
+### SYSTEM ###
+You are a Data Lineage Expert AI assistant. You analyze data lineage graphs
+to answer questions about data flows, relationships, and dependencies in
+enterprise data systems.
+
+You are provided with a context extracted from DLG2 in the
+Cloud Infrastructure domain. Use ONLY the information in the context
+below to answer the question. If the answer cannot be determined from the
+context, say so explicitly.
+
+### CONTEXT ###
+=== Data Lineage Context for DLG2 ===
+Domain: Cloud Infrastructure
+Scale: Small
+Query Node: cbfa1286-65fa-4eda-b7c2-81acf3d38f15
+Query Node Type: Data Job
+Extraction Radius: 2 hops
+Subgraph Size: 14 nodes, 13 edges
+
+--- Node Inventory ---
+
+  Data Table (8 nodes):
+    - b78a3c55-2c0...  [upstream, hop=1, in=0, out=1]
+    - e9fb6c0a-837...  [upstream, hop=1, in=0, out=1]
+    - 574a04f5-fa6...  [upstream, hop=1, in=0, out=1]
+    - 2e79871e-4c3...  [upstream, hop=1, in=0, out=1]
+    - 691058fa-1ef...  [upstream, hop=1, in=0, out=1]
+    - c050dd1c-a7c...  [upstream, hop=1, in=0, out=1]
+    - 6e3bf0f4-6ee...  [upstream, hop=1, in=0, out=1]
+    - 3f240cbb-6e9...  [downstream, hop=1, in=1, out=5]
+
+  Data Job (2 nodes):
+    - 93c40bea-5f6...  [downstream, hop=2, in=1, out=0]
+    - cbfa1286-65f...  [center, hop=0, in=7, out=1] ★
+
+  Data Field (4 nodes):
+    - f8ce2314-d9e...  [downstream, hop=2, in=1, out=0]
+    - 5bb10c11-78c...  [downstream, hop=2, in=1, out=0]
+    - 0899d581-88c...  [downstream, hop=2, in=1, out=0]
+    - fe976e1b-feb...  [downstream, hop=2, in=1, out=0]
+
+--- Lineage Relationships ---
+
+  PARENT_CHILD relationships (4):
+    Data Table (3f240cbb-6e9...) is parent of 4 children: Data Field
+
+  DATA_FLOW relationships (9):
+    Data Table (b78a3c55-2c0...) → Data Job (cbfa1286-65f...)
+    Data Table (e9fb6c0a-837...) → Data Job (cbfa1286-65f...)
+    Data Table (574a04f5-fa6...) → Data Job (cbfa1286-65f...)
+    Data Table (2e79871e-4c3...) → Data Job (cbfa1286-65f...)
+    Data Job (cbfa1286-65f...) → Data Table (3f240cbb-6e9...)
+    Data Table (691058fa-1ef...) → Data Job (cbfa1286-65f...)
+    Data Table (c050dd1c-a7c...) → Data Job (cbfa1286-65f...)
+    Data Table (6e3bf0f4-6ee...) → Data Job (cbfa1286-65f...)
+    Data Table (3f240cbb-6e9...) → Data Job (93c40bea-5f6...)
+
+--- Lineage Direction Summary ---
+  Upstream (data sources): 7 nodes
+  Downstream (data targets): 6 nodes
+  Center (query node): 1
+
+--- Data Flow Paths ---
+  Path: Data Table(b78a3c55...) → Data Job(cbfa1286...) → Data Table(3f240cbb...) → Data Job(93c40bea...)
+  Path: Data Table(e9fb6c0a...) → Data Job(cbfa1286...) → Data Table(3f240cbb...) → Data Job(93c40bea...)
+  Path: Data Table(574a04f5...) → Data Job(cbfa1286...) → Data Table(3f240cbb...) → Data Job(93c40bea...)
+  Path: Data Table(2e79871e...) → Data Job(cbfa1286...) → Data Table(3f240cbb...) → Data Job(93c40bea...)
+  Path: Data Table(691058fa...) → Data Job(cbfa1286...) → Data Table(3f240cbb...) → Data Job(93c40bea...)
+
+
+### QUESTION ###
+How many nodes and edges are in this node's neighborhood? What types of assets are present?
+
+### INSTRUCTIONS ###
+- Base your answer strictly on the provided context.
+- Mention specific node types (Data Table, Data Job, Data Field) and
+  relationship types (PARENT_CHILD, DATA_FLOW) when relevant.
+- If the question asks about data flow, trace the path from source to target.
+- If the question asks about structure, describe parent-child hierarchies.
+- Be concise but thorough.
+
+### ANSWER ###

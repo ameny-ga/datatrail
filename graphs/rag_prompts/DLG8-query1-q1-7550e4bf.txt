@@ -1,0 +1,117 @@
+### SYSTEM ###
+You are a Data Lineage Expert AI assistant. You analyze data lineage graphs
+to answer questions about data flows, relationships, and dependencies in
+enterprise data systems.
+
+You are provided with a context extracted from DLG8 in the
+Customer Service domain. Use ONLY the information in the context
+below to answer the question. If the answer cannot be determined from the
+context, say so explicitly.
+
+### CONTEXT ###
+=== Data Lineage Context for DLG8 ===
+Domain: Customer Service
+Scale: Small
+Query Node: 7550e4bf-f5fc-487c-9fee-89d671f5ffae
+Query Node Type: Data Table
+Extraction Radius: 2 hops
+Subgraph Size: 157 nodes, 158 edges
+
+--- Node Inventory ---
+
+  Data Table (5 nodes):
+    - 9d7beaa4-fe0...  [downstream, hop=2, in=1, out=0]
+    - 7550e4bf-f5f...  [center, hop=0, in=3, out=149] ★
+    - 5bb33131-56c...  [downstream, hop=2, in=1, out=0]
+    - 9613f30f-b10...  [upstream, hop=2, in=0, out=3]
+    - c8906137-5d8...  [downstream, hop=2, in=1, out=0]
+
+  Data Job (6 nodes):
+    - e770f099-3f4...  [downstream, hop=1, in=1, out=1]
+    - 35cm8bs5-h01...  [downstream, hop=1, in=1, out=1]
+    - fd67ec07-d43...  [upstream, hop=1, in=1, out=1]
+    - 72207e4c-454...  [downstream, hop=1, in=1, out=1]
+    - 52dd3106-ab9...  [upstream, hop=1, in=1, out=1]
+    - 4ad826d4-a49...  [upstream, hop=1, in=1, out=1]
+
+  Data Field (146 nodes):
+    - 35bce3a6-cb2...  [downstream, hop=1, in=1, out=0]
+    - f06f336d-855...  [downstream, hop=1, in=1, out=0]
+    - bde624bd-34d...  [downstream, hop=1, in=1, out=0]
+    - 45c40429-0f6...  [downstream, hop=1, in=1, out=0]
+    - 7012cb04-ecd...  [downstream, hop=1, in=1, out=0]
+    - 5b439081-3d8...  [downstream, hop=1, in=1, out=0]
+    - 3c46f8da-2d7...  [downstream, hop=1, in=1, out=0]
+    - dcae66dd-21b...  [downstream, hop=1, in=1, out=0]
+    - 83d63146-5f1...  [downstream, hop=1, in=1, out=0]
+    - 8aa77c27-08a...  [downstream, hop=1, in=1, out=0]
+    - 08992b91-c25...  [downstream, hop=1, in=1, out=0]
+    - f234496b-76b...  [downstream, hop=1, in=1, out=0]
+    - fcb92dba-d81...  [downstream, hop=1, in=1, out=0]
+    - 993e0235-bcf...  [downstream, hop=1, in=1, out=0]
+    - 60862da2-cd7...  [downstream, hop=1, in=1, out=0]
+    - bc9d0c38-aed...  [downstream, hop=1, in=1, out=0]
+    - 73b0a3b0-be4...  [downstream, hop=1, in=1, out=0]
+    - 8c399af4-533...  [downstream, hop=1, in=1, out=0]
+    - 4a9d093f-690...  [downstream, hop=1, in=1, out=0]
+    - a85e1cdb-d84...  [downstream, hop=1, in=1, out=0]
+    - 96d803dd-c61...  [downstream, hop=1, in=1, out=0]
+    - 385ea3ae-987...  [downstream, hop=1, in=1, out=0]
+    - 67d361f4-bca...  [downstream, hop=1, in=1, out=0]
+    - 1edcd149-738...  [downstream, hop=1, in=1, out=0]
+    - a6120013-020...  [downstream, hop=1, in=1, out=0]
+    - 6f945c8d-0b1...  [downstream, hop=1, in=1, out=0]
+    - dc004abd-a7b...  [downstream, hop=1, in=1, out=0]
+    - d342c7aa-2cd...  [downstream, hop=1, in=1, out=0]
+    - 3d56bce8-7e6...  [downstream, hop=1, in=1, out=0]
+    - 446c1aab-6ef...  [downstream, hop=1, in=1, out=0]
+    ... and 116 more Data Field nodes.
+
+--- Lineage Relationships ---
+
+  PARENT_CHILD relationships (146):
+    Data Table (7550e4bf-f5f...) is parent of 146 children: Data Field
+
+  DATA_FLOW relationships (12):
+    Data Job (e770f099-3f4...) → Data Table (c8906137-5d8...)
+    Data Table (7550e4bf-f5f...) → Data Job (e770f099-3f4...)
+    Data Table (7550e4bf-f5f...) → Data Job (35cm8bs5-h01...)
+    Data Table (7550e4bf-f5f...) → Data Job (72207e4c-454...)
+    Data Job (35cm8bs5-h01...) → Data Table (9d7beaa4-fe0...)
+    Data Job (fd67ec07-d43...) → Data Table (7550e4bf-f5f...)
+    Data Table (9613f30f-b10...) → Data Job (fd67ec07-d43...)
+    Data Table (9613f30f-b10...) → Data Job (4ad826d4-a49...)
+    Data Table (9613f30f-b10...) → Data Job (52dd3106-ab9...)
+    Data Job (72207e4c-454...) → Data Table (5bb33131-56c...)
+    Data Job (52dd3106-ab9...) → Data Table (7550e4bf-f5f...)
+    Data Job (4ad826d4-a49...) → Data Table (7550e4bf-f5f...)
+
+--- Lineage Direction Summary ---
+  Upstream (data sources): 4 nodes
+  Downstream (data targets): 152 nodes
+  Center (query node): 1
+
+--- Data Flow Paths ---
+  Path: Data Table(9613f30f...) → Data Job(fd67ec07...) → Data Table(7550e4bf...) → Data Job(e770f099...) → Data Table(c8906137...)
+  Path: Data Table(9613f30f...) → Data Job(4ad826d4...) → Data Table(7550e4bf...) → Data Job(e770f099...) → Data Table(c8906137...)
+  Path: Data Table(9613f30f...) → Data Job(52dd3106...) → Data Table(7550e4bf...) → Data Job(e770f099...) → Data Table(c8906137...)
+  Path: Data Table(9613f30f...) → Data Job(fd67ec07...) → Data Table(7550e4bf...) → Data Job(35cm8bs5...) → Data Table(9d7beaa4...)
+  Path: Data Table(9613f30f...) → Data Job(4ad826d4...) → Data Table(7550e4bf...) → Data Job(35cm8bs5...) → Data Table(9d7beaa4...)
+  Path: Data Table(9613f30f...) → Data Job(52dd3106...) → Data Table(7550e4bf...) → Data Job(35cm8bs5...) → Data Table(9d7beaa4...)
+  Path: Data Table(9613f30f...) → Data Job(fd67ec07...) → Data Table(7550e4bf...) → Data Job(72207e4c...) → Data Table(5bb33131...)
+  Path: Data Table(9613f30f...) → Data Job(4ad826d4...) → Data Table(7550e4bf...) → Data Job(72207e4c...) → Data Table(5bb33131...)
+  Path: Data Table(9613f30f...) → Data Job(52dd3106...) → Data Table(7550e4bf...) → Data Job(72207e4c...) → Data Table(5bb33131...)
+
+
+### QUESTION ###
+What is the data lineage of this node? Describe its upstream sources and downstream targets.
+
+### INSTRUCTIONS ###
+- Base your answer strictly on the provided context.
+- Mention specific node types (Data Table, Data Job, Data Field) and
+  relationship types (PARENT_CHILD, DATA_FLOW) when relevant.
+- If the question asks about data flow, trace the path from source to target.
+- If the question asks about structure, describe parent-child hierarchies.
+- Be concise but thorough.
+
+### ANSWER ###
